@@ -802,8 +802,6 @@ We thank the Lord for guidance and strength throughout this academic journey, ou
 
 ## 📄 License
 
-This repository is an **academic project** submitted in partial fulfilment of the requirements for the award of a Bachelor of Science in Computer Science at Dedan Kimathi University of Technology.
-
 No open-source license file is currently included. All rights remain with the authors unless otherwise stated. For reuse, adaptation, or collaboration, please contact the project authors through the repository.
 
 ---
